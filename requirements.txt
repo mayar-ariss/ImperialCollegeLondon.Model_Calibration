@@ -1,0 +1,11 @@
+numpy
+scipy
+pandas
+matplotlib
+networkx
+wntr
+cvxpy
+ecos
+pydantic
+scikit-sparse
+ipython
