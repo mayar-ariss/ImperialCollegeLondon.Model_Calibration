@@ -2,6 +2,8 @@
 
 Code for the article [**Water Labyrinth: Hydraulic Model Calibration using Sequential Convex Programming**](https://medium.com/@mayar.ariss/water-labyrinth-539d265d3f1d) (Mayar Ariss, Medium, January 2024).
 
+The work builds on the course materials and code by [Bradley Jenks](https://github.com/bradleywjenks) for the Imperial College London modules CIVE 70019 and CIVE 70057 ([bradleywjenks/CIVE_70019_70057](https://github.com/bradleywjenks/CIVE_70019_70057)): the network models, the datasets, the helper functions in `functions/` and the structure of the calibration exercise are his.
+
 The notebook calibrates the hydraulic model of EXNING, a district metered area (DMA) in Anglian Water's distribution network, against four days of hourly pressure-head measurements from 14 sensors. It estimates the pipes' Hazen–Williams roughness coefficients by sequential convex programming (SCP): a sequence of convex approximations of the non-convex calibration problem, each solved with CVXPY inside an adaptive trust region. Work done at InfraSense Labs, Imperial College London.
 
 ## Contents
@@ -27,7 +29,7 @@ jupyter notebook hydraulic_model_calibration.ipynb
 
 ## Credits
 
-- The network models, datasets and helper functions come from the course materials of Bradley Jenks for the Imperial College London modules CIVE 70019 and CIVE 70057: [bradleywjenks/CIVE_70019_70057](https://github.com/bradleywjenks/CIVE_70019_70057). The EXNING data describe Anglian Water's network.
+- Jenks, B. (2023). *CIVE 70019/70057* [Source code]. GitHub. https://github.com/bradleywjenks/CIVE_70019_70057. The EXNING data describe Anglian Water's network.
 - Hydraulic simulation uses [WNTR](https://github.com/USEPA/WNTR) (Klise et al., 2017) and optimisation uses [CVXPY](https://www.cvxpy.org/).
 
 ## Licence
